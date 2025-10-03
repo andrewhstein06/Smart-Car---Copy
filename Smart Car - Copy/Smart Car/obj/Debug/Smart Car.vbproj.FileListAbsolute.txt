@@ -1,0 +1,12 @@
+C:\Users\a_stein\source\repos\Smart Car\Smart Car\bin\Debug\Smart Car.exe.config
+C:\Users\a_stein\source\repos\Smart Car\Smart Car\bin\Debug\Smart Car.exe
+C:\Users\a_stein\source\repos\Smart Car\Smart Car\bin\Debug\Smart Car.pdb
+C:\Users\a_stein\source\repos\Smart Car\Smart Car\bin\Debug\Smart Car.xml
+C:\Users\a_stein\source\repos\Smart Car\Smart Car\obj\Debug\Smart Car.vbprojAssemblyReference.cache
+C:\Users\a_stein\source\repos\Smart Car\Smart Car\obj\Debug\Smart_Car.Form1.resources
+C:\Users\a_stein\source\repos\Smart Car\Smart Car\obj\Debug\Smart_Car.Resources.resources
+C:\Users\a_stein\source\repos\Smart Car\Smart Car\obj\Debug\Smart Car.vbproj.GenerateResource.cache
+C:\Users\a_stein\source\repos\Smart Car\Smart Car\obj\Debug\Smart Car.vbproj.CoreCompileInputs.cache
+C:\Users\a_stein\source\repos\Smart Car\Smart Car\obj\Debug\Smart Car.exe
+C:\Users\a_stein\source\repos\Smart Car\Smart Car\obj\Debug\Smart Car.xml
+C:\Users\a_stein\source\repos\Smart Car\Smart Car\obj\Debug\Smart Car.pdb
